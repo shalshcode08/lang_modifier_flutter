@@ -1,3 +1,4 @@
+import 'package:example_app/l10n/l10n.dart';
 import 'package:example_app/widgets/card_with_cta.dart';
 import 'package:example_app/widgets/simple_card_text.dart';
 import 'package:flutter/material.dart';
@@ -8,42 +9,33 @@ class HomeScreen extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final textTheme = Theme.of(context).textTheme;
+    final l10n = context.l10n;
 
     return Scaffold(
-      appBar: AppBar(title: const Text('Home')),
+      appBar: AppBar(title: Text(l10n.homeTitle)),
       body: SafeArea(
         child: ListView(
           padding: const EdgeInsets.all(16),
           children: [
             Text(
-              'This is a simple testing app',
+              l10n.homeHeading,
               style: textTheme.headlineSmall?.copyWith(
                 fontWeight: FontWeight.bold,
               ),
             ),
             const SizedBox(height: 8),
-            Text(
-              'This app is a small playground for trying out ideas and '
-              'testing features. It has a home screen and a profile screen, '
-              'and you can switch between them using the navigation bar at '
-              'the bottom. Nothing here is real yet, so feel free to explore.',
-              style: textTheme.bodyMedium,
-            ),
+            Text(l10n.homeIntro, style: textTheme.bodyMedium),
             const SizedBox(height: 24),
-            const SimpleCardText(
-              title: 'Simple card',
-              subtitle:
-                  'A rounded card with a solid border, a title and a '
-                  'subtitle.',
+            SimpleCardText(
+              title: l10n.homeSimpleCardTitle,
+              subtitle: l10n.homeSimpleCardSubtitle,
             ),
             const SizedBox(height: 16),
             CardWithCta(
-              title: 'Action card',
-              subtitle:
-                  'The same card with a primary and a secondary '
-                  'button below.',
-              primaryLabel: 'Continue',
-              secondaryLabel: 'Cancel',
+              title: l10n.homeActionCardTitle,
+              subtitle: l10n.homeActionCardSubtitle,
+              primaryLabel: l10n.commonContinue,
+              secondaryLabel: l10n.commonCancel,
               onPrimaryPressed: () {},
               onSecondaryPressed: () {},
             ),

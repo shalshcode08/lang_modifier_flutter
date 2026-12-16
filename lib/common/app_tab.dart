@@ -1,3 +1,4 @@
+import 'package:example_app/l10n/l10n.dart';
 import 'package:example_app/screens/home_screen.dart';
 import 'package:example_app/screens/profile_screen.dart';
 import 'package:flutter/material.dart';
@@ -28,16 +29,16 @@ class _AppTabState extends State<AppTab> {
             _selectedIndex = index;
           });
         },
-        destinations: const [
+        destinations: [
           NavigationDestination(
-            icon: Icon(Icons.home_outlined),
-            selectedIcon: Icon(Icons.home),
-            label: "Home",
+            icon: const Icon(Icons.home_outlined),
+            selectedIcon: const Icon(Icons.home),
+            label: context.l10n.homeTitle,
           ),
           NavigationDestination(
-            icon: Icon(Icons.person_outline),
-            selectedIcon: Icon(Icons.person),
-            label: "Profile",
+            icon: const Icon(Icons.person_outline),
+            selectedIcon: const Icon(Icons.person),
+            label: context.l10n.profileTitle,
           ),
         ],
       ),

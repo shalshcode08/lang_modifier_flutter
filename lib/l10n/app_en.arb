@@ -1,0 +1,30 @@
+{
+  "@@locale": "en",
+
+  "appTitle": "Flutter Demo",
+  "@appTitle": { "description": "App name shown by the OS in the task switcher." },
+
+  "homeTitle": "Home",
+  "@homeTitle": { "description": "Home screen app bar title and bottom nav label." },
+
+  "profileTitle": "Profile",
+  "@profileTitle": { "description": "Profile screen app bar title and bottom nav label." },
+
+  "homeHeading": "This is a simple testing app",
+  "homeIntro": "This app is a small playground for trying out ideas and testing features. It has a home screen and a profile screen, and you can switch between them using the navigation bar at the bottom. Nothing here is real yet, so feel free to explore.",
+
+  "homeSimpleCardTitle": "Simple card",
+  "homeSimpleCardSubtitle": "A rounded card with a solid border, a title and a subtitle.",
+  "homeActionCardTitle": "Action card",
+  "homeActionCardSubtitle": "The same card with a primary and a secondary button below.",
+
+  "commonContinue": "Continue",
+  "commonCancel": "Cancel",
+
+  "profileName": "Name",
+  "@profileName": { "description": "Label above the user's name on the Profile screen." },
+  "commonAppLanguage": "App language",
+  "@commonAppLanguage": { "description": "Row that opens the app language picker." },
+  "commonChooseLanguage": "Choose language",
+  "@commonChooseLanguage": { "description": "Title of the language picker bottom sheet." }
+}
